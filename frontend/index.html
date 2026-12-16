@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="HomeKart - Discover homemade products and support local small businesses."
+    >
+
+    <meta name="theme-color" content="#175c42">
+
+    <title>HomeKart | Shop Local</title>
+
+    <!-- HomeKart CSS -->
+
+    <link rel="stylesheet" href="/style.css">
+
+    <!-- Razorpay Payment Gateway -->
+
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+
+</head>
+
+<body>
+
+    <!-- =================================
+         HEADER
+    ================================== -->
+
+    <
+<header>
+
+    <h1>🛍️ HomeKart</h1>
+
+    <p data-i18n="tagline">
+        Shop Local. Support Homemakers.
+        Discover Small Businesses.
+    </p>
+
+</header>
+
+<nav>
+
+    <button onclick="shop()">
+        🏠 <span data-i18n="shop">Shop</span>
+    </button>
+
+    <button onclick="shop(true)">
+        🏷️ <span data-i18n="deals">Deals</span>
+    </button>
+
+    <button onclick="account()">
+        👤 <span data-i18n="account">Account</span>
+    </button>
+
+    <button onclick="orders()">
+        📦 <span data-i18n="orders">Orders</span>
+    </button>
+
+    <button onclick="paymentHistory()">
+        <span data-i18n="paymentHistory">
+            Payment History
+        </span>
+    </button>
+
+    <button id="cartButton" disabled>
+        🛒 <span data-i18n="cart">Cart</span>
+        <span id="cartCount">0</span>
+    </button>
+
+    <select
+        id="languageSelect"
+        onchange="changeLanguage(this.value)"
+    >
+
+        <option value="en">English</option>
+
+        <option value="te">తెలుగు</option>
+
+    </select>
+
+</nav>
+
+    </header>
+
+
+
+
+    <!-- =================================
+         DYNAMIC APPLICATION CONTENT
+    ================================== -->
+
+    <main id="main">
+
+        <h2>Welcome to HomeKart</h2>
+
+        <p>Loading products. Please wait...</p>
+
+    </main>
+
+
+    <!-- =================================
+         FOOTER
+    ================================== -->
+
+    <footer>
+
+        <h3 style="color: white;">
+
+            HomeKart
+
+        </h3>
+
+        <p>
+
+            Connecting local businesses
+            with nearby customers.
+
+        </p>
+
+        <p>
+
+            Food | Art & Craft | Beauty |
+            Flowers | Jewellery |
+            Clothing | Groceries
+
+        </p>
+
+        <p>
+
+            Supporting Homemakers and
+            Small Business Entrepreneurs.
+
+        </p>
+
+        <p>
+
+            Developed by Palle Nandhini
+
+        </p>
+
+        <p>
+
+            &copy; 2026 HomeKart.
+            All rights reserved.
+
+        </p>
+
+    </footer>
+
+
+    <!-- =================================
+         JAVASCRIPT DISABLED MESSAGE
+    ================================== -->
+
+    <noscript>
+
+        <p style="text-align: center; color: red;">
+
+            Please enable JavaScript
+            to use HomeKart.
+
+        </p>
+
+    </noscript>
+
+
+    <!-- =================================
+         HOMEKART JAVASCRIPT CONNECTION
+    ================================== -->
+
+
+<script src="/translations.js"></script>
+<script src="/app.js"></script>
+<script src="/admin.js"></script>
+
+</body>
+</html>

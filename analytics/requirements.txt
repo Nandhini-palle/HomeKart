@@ -1,0 +1,7 @@
+pyspark==3.5.3
+pandas
+matplotlib
+mysql-connector-python
+python-dotenv
+streamlit
+plotly

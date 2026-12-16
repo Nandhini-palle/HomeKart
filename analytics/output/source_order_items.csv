@@ -1,0 +1,4 @@
+order_id,product_id,quantity,unit_price,discount_amount,product_name,business_id,brand_name,category_name
+1,6,1,400.00,0.00,Kaju Katli,2,Sweet Moments,Food
+2,6,1,400.00,0.00,Kaju Katli,2,Sweet Moments,Food
+3,21,1,250.00,0.00,Jasmine Garland,5,Blossom Flowers,Real Flowers

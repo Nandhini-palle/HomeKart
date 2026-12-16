@@ -1,0 +1,34 @@
+﻿seller,email,brand,area,city,category,subcategory,product,price_inr,stock,unit,discount_percent
+Lakshmi,homekart.demo1@example.com,Amma's Kitchen,LB Nagar,Hyderabad,Food,Vegetarian Pickles,Mango Pickle,250,20,1 pack,10
+Lakshmi,homekart.demo1@example.com,Amma's Kitchen,LB Nagar,Hyderabad,Food,Non Vegetarian Pickles,Chicken Pickle,450,20,1 pack,0
+Lakshmi,homekart.demo1@example.com,Amma's Kitchen,LB Nagar,Hyderabad,Food,Snacks,Murukulu,150,20,1 pack,0
+Priya,homekart.demo2@example.com,Sweet Moments,Dilsukhnagar,Hyderabad,Food,Chocolates,Chocolate Gift Box,350,20,1 pack,10
+Priya,homekart.demo2@example.com,Sweet Moments,Dilsukhnagar,Hyderabad,Food,Laddus,Besan Laddu,200,20,1 pack,0
+Priya,homekart.demo2@example.com,Sweet Moments,Dilsukhnagar,Hyderabad,Food,Sweets,Kaju Katli,400,20,1 pack,0
+Anjali,homekart.demo3@example.com,Creative Hands,Kothapet,Hyderabad,Art and Craft,Clay Arts,Handmade Clay Pot,499,20,1 item,10
+Anjali,homekart.demo3@example.com,Creative Hands,Kothapet,Hyderabad,Art and Craft,Paintings,Canvas Painting,650,20,1 item,0
+Anjali,homekart.demo3@example.com,Creative Hands,Kothapet,Hyderabad,Art and Craft,Paper Flowers,Paper Rose Set,180,20,1 item,0
+Anjali,homekart.demo3@example.com,Creative Hands,Kothapet,Hyderabad,Art and Craft,Bead Jewellery,Beaded Bracelet,220,20,1 item,0
+Anjali,homekart.demo3@example.com,Creative Hands,Kothapet,Hyderabad,Art and Craft,Gift Hampers,Festive Hamper,850,20,1 item,0
+Anjali,homekart.demo3@example.com,Creative Hands,Kothapet,Hyderabad,Art and Craft,Marriage Combos,Wedding Gift Set,1500,20,1 item,0
+Anjali,homekart.demo3@example.com,Creative Hands,Kothapet,Hyderabad,Art and Craft,Customized Gifts,Personalized Frame,550,20,1 item,0
+Divya,homekart.demo4@example.com,Glow Beauty Studio,Nagole,Hyderabad,Beauty,Makeup,Party Makeup,1200,5,1 session,10
+Divya,homekart.demo4@example.com,Glow Beauty Studio,Nagole,Hyderabad,Beauty,Hairstyle,Hair Styling,600,5,1 session,0
+Divya,homekart.demo4@example.com,Glow Beauty Studio,Nagole,Hyderabad,Beauty,Saree Draping,Saree Draping Session,500,5,1 session,0
+Divya,homekart.demo4@example.com,Glow Beauty Studio,Nagole,Hyderabad,Beauty,Mehendi,Mehendi Session,700,5,1 session,0
+Divya,homekart.demo4@example.com,Glow Beauty Studio,Nagole,Hyderabad,Beauty,Beauty Combos,Beauty Package,2000,5,1 session,0
+Divya,homekart.demo4@example.com,Glow Beauty Studio,Nagole,Hyderabad,Beauty,Bridal Makeup,Bridal Makeup Package,3500,5,1 session,0
+Kavitha,homekart.demo5@example.com,Blossom Flowers,Uppal,Hyderabad,Real Flowers,Bouquets,Rose Bouquet,450,20,1 item,10
+Kavitha,homekart.demo5@example.com,Blossom Flowers,Uppal,Hyderabad,Real Flowers,Garlands,Jasmine Garland,250,20,1 item,0
+Kavitha,homekart.demo5@example.com,Blossom Flowers,Uppal,Hyderabad,Real Flowers,Hair Veni,Jasmine Veni,150,20,1 item,0
+Kavitha,homekart.demo5@example.com,Blossom Flowers,Uppal,Hyderabad,Real Flowers,Poola Jada,Traditional Poola Jada,800,20,1 item,0
+Kavitha,homekart.demo5@example.com,Blossom Flowers,Uppal,Hyderabad,Real Flowers,Flower Decorations,Flower Decor Package,2500,20,1 item,0
+Sneha,homekart.demo6@example.com,Elegant Jewellery,Habsiguda,Hyderabad,Jewellery,Earrings,Handmade Earrings,299,20,1 item,10
+Sneha,homekart.demo6@example.com,Elegant Jewellery,Habsiguda,Hyderabad,Jewellery,Bangles,Silk Thread Bangles,350,20,1 item,0
+Sneha,homekart.demo6@example.com,Elegant Jewellery,Habsiguda,Hyderabad,Jewellery,Necklaces,Beaded Necklace,650,20,1 item,0
+Sirisha,homekart.demo7@example.com,Traditional Threads,Kukatpally,Hyderabad,Clothing,Sarees,Traditional Cotton Saree,1200,20,1 item,10
+Sirisha,homekart.demo7@example.com,Traditional Threads,Kukatpally,Hyderabad,Clothing,Kurtis,Cotton Kurti,750,20,1 item,0
+Sirisha,homekart.demo7@example.com,Traditional Threads,Kukatpally,Hyderabad,Clothing,Hand Painted Clothing,Painted Dupatta,900,20,1 item,0
+Padma,homekart.demo8@example.com,Natural Home Foods,Miyapur,Hyderabad,Groceries,Spices,Turmeric Powder,120,20,1 pack,10
+Padma,homekart.demo8@example.com,Natural Home Foods,Miyapur,Hyderabad,Groceries,Homemade Masalas,Garam Masala,180,20,1 pack,0
+Padma,homekart.demo8@example.com,Natural Home Foods,Miyapur,Hyderabad,Groceries,Organic Products,Organic Millet Mix,220,20,1 pack,0

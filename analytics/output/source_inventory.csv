@@ -1,0 +1,34 @@
+product_id,product_name,price,stock_quantity,brand_name,category_name
+1,Mango Pickle,250.00,20,Amma's Kitchen,Food
+2,Chicken Pickle,450.00,20,Amma's Kitchen,Food
+3,Murukulu,150.00,20,Amma's Kitchen,Food
+4,Chocolate Gift Box,350.00,20,Sweet Moments,Food
+5,Besan Laddu,200.00,20,Sweet Moments,Food
+6,Kaju Katli,400.00,18,Sweet Moments,Food
+7,Handmade Clay Pot,499.00,20,Creative Hands,Art and Craft
+8,Canvas Painting,650.00,20,Creative Hands,Art and Craft
+9,Paper Rose Set,180.00,20,Creative Hands,Art and Craft
+10,Beaded Bracelet,220.00,20,Creative Hands,Art and Craft
+11,Festive Hamper,850.00,20,Creative Hands,Art and Craft
+12,Wedding Gift Set,1500.00,20,Creative Hands,Art and Craft
+13,Personalized Frame,550.00,20,Creative Hands,Art and Craft
+14,Party Makeup,1200.00,5,Glow Beauty Studio,Beauty
+15,Hair Styling,600.00,5,Glow Beauty Studio,Beauty
+16,Saree Draping Session,500.00,5,Glow Beauty Studio,Beauty
+17,Mehendi Session,700.00,5,Glow Beauty Studio,Beauty
+18,Beauty Package,2000.00,5,Glow Beauty Studio,Beauty
+19,Bridal Makeup Package,3500.00,5,Glow Beauty Studio,Beauty
+20,Rose Bouquet,450.00,20,Blossom Flowers,Real Flowers
+21,Jasmine Garland,250.00,19,Blossom Flowers,Real Flowers
+22,Jasmine Veni,150.00,20,Blossom Flowers,Real Flowers
+23,Traditional Poola Jada,800.00,20,Blossom Flowers,Real Flowers
+24,Flower Decor Package,2500.00,20,Blossom Flowers,Real Flowers
+25,Handmade Earrings,299.00,20,Elegant Jewellery,Jewellery
+26,Silk Thread Bangles,350.00,20,Elegant Jewellery,Jewellery
+27,Beaded Necklace,650.00,20,Elegant Jewellery,Jewellery
+28,Traditional Cotton Saree,1200.00,20,Traditional Threads,Clothing
+29,Cotton Kurti,750.00,20,Traditional Threads,Clothing
+30,Painted Dupatta,900.00,20,Traditional Threads,Clothing
+31,Turmeric Powder,120.00,20,Natural Home Foods,Groceries
+32,Garam Masala,180.00,20,Natural Home Foods,Groceries
+33,Organic Millet Mix,220.00,20,Natural Home Foods,Groceries

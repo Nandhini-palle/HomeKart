@@ -1,0 +1,12 @@
+
+Flask
+Flask-Cors
+Flask-Limiter
+mysql-connector-python
+python-dotenv
+Werkzeug
+Pillow
+razorpay
+gunicorn
+redis
+requests

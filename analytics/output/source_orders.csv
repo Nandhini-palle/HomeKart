@@ -1,0 +1,4 @@
+order_id,user_id,total_amount,order_status,payment_method,payment_status,order_date
+1,38,400.00,Confirmed,Cash on Delivery,Pending,2026-12-15 11:17:16
+2,38,400.00,Pending,Cash on Delivery,Pending,2026-12-15 11:28:02
+3,38,250.00,Pending,Cash on Delivery,Pending,2026-12-16 11:58:05

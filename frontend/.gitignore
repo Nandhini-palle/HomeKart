@@ -1,0 +1,81 @@
+
+# ==========================================
+# HOMEKART GIT IGNORE
+# ==========================================
+
+# Environment variables and credentials
+
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python virtual environments
+
+.venv/
+venv/
+env/
+
+# Python cache
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE settings
+
+.vscode/
+.idea/
+
+# System files
+
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+
+*.log
+*.tmp
+spark_error.txt
+
+# Analytics output and private data
+
+analytics/output/
+analytics/.streamlit/secrets.toml
+dataset/
+*.csv
+
+# Database backups
+
+*.dump
+*.bak
+*.sql.gz
+database/*backup*
+database/*export*
+
+# Local account administration scripts
+
+backend/create_admin.py
+backend/reset_seller_password.py
+
+# Uploaded customer and seller images
+
+frontend/images/*
+!frontend/images/.gitkeep
+
+# Spark temporary files
+
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Testing cache
+
+.pytest_cache/
+.coverage
+
+# ==========================================
+# END
+# ==========================================
