@@ -81,44 +81,42 @@ MAX_IMAGE_SIZE = 5 * 1024 * 1024
 # MYSQL DATABASE CONNECTION
 # ==========================================
 
+
 def db():
+    db_mode = os.getenv("DB_MODE", "local").strip().lower()
 
-    return mysql.connector.connect(
+    config = {
+        "host": os.getenv("DB_HOST", "localhost"),
+        "port": int(os.getenv("DB_PORT", "3307")),
+        "user": os.getenv("DB_USER", "root"),
+        "password": os.getenv("DB_PASSWORD", ""),
+        "database": os.getenv("DB_NAME", "homekart"),
+        "charset": "utf8mb4",
+        "connection_timeout": 15
+    }
 
-        host=os.getenv('DB_HOST', 'localhost'),
+    if db_mode == "cloud":
+        ca_path = (
+            Path(__file__).resolve().parent
+            / "certs"
+            / "isrgrootx1.pem"
+        )
 
-        port=int(os.getenv('DB_PORT', '3307')),
+        if not ca_path.is_file():
+            raise FileNotFoundError(
+                "TiDB CA certificate not found."
+            )
 
-        user=os.getenv('DB_USER', 'root'),
+        config.update({
+            "ssl_ca": str(ca_path),
+            "ssl_verify_cert": True,
+            "ssl_verify_identity": True
+        })
 
-        password=os.getenv('DB_PASSWORD', ''),
+    elif db_mode != "local":
+        raise ValueError("Invalid DB_MODE configuration")
 
-        database='homekart',
-
-        charset='utf8mb4'
-    )
-
-
-# ==========================================
-# DATABASE QUERY FUNCTION
-# ==========================================
-
-def q(sql, args=()):
-
-    with db() as c:
-
-        with c.cursor(dictionary=True) as cur:
-
-            cur.execute(sql, args)
-
-            if cur.with_rows:
-
-                return cur.fetchall()
-
-            c.commit()
-
-            return cur.lastrowid
-
+    return mysql.connector.connect(**config)
 
 # ==========================================
 # COMMON FUNCTIONS

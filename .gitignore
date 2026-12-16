@@ -1,3 +1,135 @@
 .venv/
 .env
 __pycache__/
+
+# ==========================================
+# HOMEKART GIT IGNORE
+# ==========================================
+
+# Environment variables and credentials
+
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python virtual environments
+
+.venv/
+venv/
+env/
+
+# Python cache
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE settings
+
+.vscode/
+.idea/
+
+# System files
+
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+
+*.log
+*.tmp
+spark_error.txt
+
+# Analytics output and private data
+
+analytics/output/
+analytics/.streamlit/secrets.toml
+dataset/
+*.csv
+
+# Database backups
+
+*.dump
+*.bak
+*.sql.gz
+database/*backup*
+database/*export*
+
+# Local account administration scripts
+
+backend/create_admin.py
+backend/reset_seller_password.py
+
+# Uploaded customer and seller images
+
+frontend/images/*
+!frontend/images/.gitkeep
+
+# Spark temporary files
+
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Testing cache
+
+.pytest_cache/
+.coverage
+
+# ==========================================
+# END
+# ==========================================
+
+# Environment variables and passwords
+.env
+.env.*
+!.env.example
+*.env.backup
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Private certificates and keys
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Allow public TiDB CA certificate
+!backend/certs/isrgrootx1.pem
+
+# Database exports
+homekart_cloud_schema.sql
+homekart_products.sql
+homekart_categories.sql
+*.sql.backup
+*.dump
+
+# Analytics generated reports
+analytics/output/
+
+# Log files
+*.log
+spark_error.txt
+
+# Editor settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary and backup files
+*.tmp
+*.bak
