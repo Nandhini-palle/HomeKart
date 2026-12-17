@@ -118,6 +118,17 @@ def db():
 
     return mysql.connector.connect(**config)
 
+def q(sql, params=()):
+    with db() as conn:
+        with conn.cursor(dictionary=True) as cursor:
+            cursor.execute(sql, params)
+
+            if cursor.with_rows:
+                return cursor.fetchall()
+
+            conn.commit()
+            return cursor.lastrowid
+
 # ==========================================
 # COMMON FUNCTIONS
 # ==========================================
@@ -252,77 +263,57 @@ def categories():
 # ==========================================
 
 @app.get('/api/products')
+
 def products():
-
     return jsonify(q('''
-
         SELECT
-
             p.*,
-
             b.brand_name,
-
             c.category_name,
-
             c.category_name_te,
-
             s.subcategory_name,
-
             s.subcategory_name_te,
-
             COALESCE(l.area, '') AS area,
-
             COALESCE(l.city, '') AS city,
-
             COALESCE(d.discount, 0) AS discount
 
         FROM products p
 
         JOIN businesses b
-            USING(business_id)
+            ON p.business_id = b.business_id
 
         JOIN subcategories s
-            USING(subcategory_id)
+            ON p.subcategory_id = s.subcategory_id
 
         JOIN categories c
-            USING(category_id)
-
-        LEFT JOIN business_locations l
-
-            ON l.location_id = (
-
-                SELECT MIN(location_id)
-
-                FROM business_locations
-
-                WHERE business_id = b.business_id
-
-            )
+            ON s.category_id = c.category_id
 
         LEFT JOIN (
-
             SELECT
+                business_id,
+                MIN(location_id) AS min_location_id
+            FROM business_locations
+            GROUP BY business_id
+        ) first_loc
+            ON first_loc.business_id = b.business_id
 
+        LEFT JOIN business_locations l
+            ON l.location_id = first_loc.min_location_id
+
+        LEFT JOIN (
+            SELECT
                 product_id,
-
                 MAX(discount_percentage) AS discount
-
             FROM discounts
-
             WHERE is_active = 1
-
             AND NOW() BETWEEN start_date AND end_date
-
             GROUP BY product_id
-
-        ) d USING(product_id)
+        ) d
+            ON d.product_id = p.product_id
 
         WHERE p.is_available = 1
-
         AND b.is_active = 1
-
     '''))
-
 
 # ==========================================
 # CUSTOMER AND SELLER REGISTRATION
